@@ -1,3 +1,4 @@
 [package]
 name = "almide_grammar"
-version = "0.2.0"
+version = "0.2.1"
+repository = "https://github.com/almide/almide-grammar"
